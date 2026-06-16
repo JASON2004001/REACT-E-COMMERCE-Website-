@@ -1,8 +1,8 @@
 import { BrowserRouter as Router, Routes, Route, Link } from "react-router-dom";
-import HomePage from "./Components/HomePage";
-import ProductsPage from "./Components/ProductsPage";
-import AboutPage from "./Components/AboutPage";
-import ContactsPage from "./Components/ContactsPage";
+import HomePage from "./pages/HomePage";
+import ProductsPage from "./pages/ProductsPage";
+import AboutPage from "./pages/AboutPage";
+import ContactsPage from "./pages/ContactsPage";
 
 const App = () => {
   return (

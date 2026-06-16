@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import Card from "./Cards";
-import productImg from "./Product.jpg";   
+import productImg from "./product.png";   
 
 const ProductsPage = () => {
   const [products, setProducts] = useState([]);
